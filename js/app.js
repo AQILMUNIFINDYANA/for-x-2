@@ -9,7 +9,6 @@
   const letterSubtitleEl = document.getElementById("letterSubtitle");
 
   const galleryEl = document.getElementById("gallery");
-  const photoUploadInput = document.getElementById("photoUpload");
 
   const modalEl = document.getElementById("modal");
   const modalImgEl = document.getElementById("modalImg");
@@ -205,28 +204,6 @@
   }
 
   renderInitialGallery();
-
-  photoUploadInput.addEventListener("change", (event) => {
-    const files = [...event.target.files];
-    if (!files.length) return;
-
-    // Remove placeholder-only cards when user previews real images locally
-    if (config.photos && config.photos.length === 0 && modalItems.length === 0) {
-      galleryEl.innerHTML = "";
-    }
-
-    files.forEach((file) => {
-      if (!file.type.startsWith("image/")) return;
-      const url = URL.createObjectURL(file);
-      createPhotoCard({
-        src: url,
-        caption: "Tulis caption…",
-        editable: true
-      });
-    });
-
-    photoUploadInput.value = "";
-  });
 
   closeModalBtn.addEventListener("click", closeModal);
   prevModalBtn.addEventListener("click", () => stepModal(-1));

@@ -18,8 +18,13 @@ Dengan penuh sayang,
 Seseorang dari X-2 ❤️`,
 
   // Daftar foto yang tampil otomatis untuk semua pengunjung.
-  // Contoh item: { src: "assets/photos/foto-1.jpg", caption: "Kebersamaan X-2", rot: "-2deg" }
-  photos: [],
+  photos: [
+    { src: "assets/photos/foto-1.jpg", caption: "Jalan-jalan & mirror selfie bareng", rot: "-2.5deg" },
+    { src: "assets/photos/foto-2.jpg", caption: "Karya kipas warna-warni X-2", rot: "1.8deg" },
+    { src: "assets/photos/foto-3.jpg", caption: "Momen hangat di kelas", rot: "-1.5deg" },
+    { src: "assets/photos/foto-4.jpg", caption: "Seragam Pramuka di ruang kelas", rot: "2.2deg" },
+    { src: "assets/photos/foto-5.jpg", caption: "Batik Day · barudak X-2 SMAN 28", rot: "-1.8deg" }
+  ],
 
   // File musik utama yang ikut terpublish di GitHub.
   // Contoh: { src: "assets/audio/sebuah-kisah-klasik.mp3", title: "Sebuah Kisah Klasik", artist: "Sheila on 7" }
