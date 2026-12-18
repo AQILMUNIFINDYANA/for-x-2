@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff4f5">
+  <title>Hai barudak X-2 ❤️</title>
+  <meta name="description" content="Ada sedikit cerita, tawa, dan kenangan X-2 yang ingin kita buka kembali.">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aqilmunifindyana.github.io/for-x-2/">
+  <meta property="og:title" content="Hai barudak X-2 ❤️">
+  <meta property="og:description" content="Untuk sebuah cerita yang tak terlupakan. Buka surat dan lihat kembali kenangan X-2.">
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fff4f5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='34'%3E%E2%9D%A4%EF%B8%8F%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="sparkles" id="sparkles" aria-hidden="true"></div>
+
+  <!-- Floating mini music control (visible after opening letter) -->
+  <button class="mini-music hidden" id="miniMusicBtn" type="button" aria-label="Putar atau jeda musik">
+    <span class="mini-disc" id="miniDisc">♫</span>
+    <span id="miniMusicLabel">Putar Lagu</span>
+  </button>
+
+  <div class="wrap">
+    <section class="hero" id="home">
+      <div class="hero-card">
+        <div class="eyebrow">untuk sebuah cerita yang tak terlupakan</div>
+        <h1>Hai barudak<br>X-2 <span class="accent-heart">❤️</span></h1>
+        <p class="sub">Ada sedikit cerita, tawa, dan kenangan<br>yang ingin kita buka kembali.</p>
+
+        <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Buka surat">
+          <div class="env-body"></div>
+          <div class="flap"></div>
+          <div class="seal">♥</div>
+        </div>
+
+        <div class="open-hint">sentuh amplopnya untuk membuka surat</div>
+        <button class="btn hero-btn" id="openBtn" type="button">Buka surat ✉</button>
+      </div>
+    </section>
+
+    <main id="main" class="hidden">
+      <section class="section" id="letter">
+        <div class="section-head">
+          <div class="eyebrow">sebuah surat kecil</div>
+          <h2>Sebuah Kisah Klasik</h2>
+          <p class="sub" id="letterSubtitle">Sheila on 7 · soundtrack untuk kenangan kita</p>
+        </div>
+        <div class="paper">
+          <div class="letter cursor" id="typed"></div>
+        </div>
+        <div class="toolbar">
+          <button class="btn" id="replayBtn" type="button">Baca ulang ✨</button>
+        </div>
+      </section>
+
+      <section class="section" id="memories">
+        <div class="section-head">
+          <div class="eyebrow">potongan waktu</div>
+          <h2>Galeri Kenangan 📸</h2>
+          <p class="sub">Setiap foto punya cerita. Klik foto untuk melihat lebih jelas.</p>
+        </div>
+
+        <div class="gallery" id="gallery"></div>
+
+        <div class="toolbar gallery-tools">
+          <label class="upload" title="Hanya tampil sementara di browser kamu">
+            ＋ Coba tambah foto (lokal)
+            <input type="file" id="photoUpload" accept="image/*" multiple>
+          </label>
+        </div>
+      </section>
+
+      <section class="section" id="song">
+        <div class="section-head">
+          <div class="eyebrow">putar kembali</div>
+          <h2>Musik Kenangan 🎵</h2>
+          <p class="sub">Lagu yang selalu mengingatkan kita pada masa-masa di X-2.</p>
+        </div>
+
+        <div class="paper music-card">
+          <div class="track">
+            <div class="disc" id="disc">♫</div>
+            <div class="track-meta">
+              <strong id="songName">Sebuah Kisah Klasik</strong>
+              <small id="songInfo">Sheila on 7</small>
+            </div>
+          </div>
+
+          <div class="player-controls">
+            <div class="progress-wrap" id="progressWrap">
+              <span class="time" id="currentTime">0:00</span>
+              <input type="range" id="seekBar" class="seek-bar" min="0" max="100" value="0" aria-label="Posisi lagu">
+              <span class="time" id="totalTime">0:00</span>
+            </div>
+            <div class="toolbar player-buttons">
+              <button class="btn" id="playBtn" type="button">▶ Play</button>
+              <label class="upload">
+                Pilih lagu lain
+                <input type="file" id="audioUpload" accept="audio/*">
+              </label>
+            </div>
+          </div>
+
+          <audio id="audio" preload="metadata" loop></audio>
+        </div>
+      </section>
+
+      <section class="end" id="ending">
+        <div class="heart">♥</div>
+        <div class="eyebrow">sampai jumpa di cerita berikutnya</div>
+        <h2>Love u all ❤️</h2>
+        <p>Terima kasih sudah menjadi bagian dari kisah ini.</p>
+        <p class="serif ending-tagline">X-2, forever in our memories.</p>
+      </section>
+    </main>
+
+    <footer>Dibuat dengan banyak kenangan · X-2 ♡</footer>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal hidden" id="modal" role="dialog" aria-modal="true" aria-label="Tampilan foto kenangan">
+    <button class="modal-close" id="closeModal" type="button" aria-label="Tutup">×</button>
+    <button class="modal-nav modal-prev hidden" id="prevModal" type="button" aria-label="Foto sebelumnya">‹</button>
+    <figure class="modal-figure">
+      <img id="modalImg" src="" alt="Foto kenangan diperbesar">
+      <figcaption class="modal-caption" id="modalCaption"></figcaption>
+    </figure>
+    <button class="modal-nav modal-next hidden" id="nextModal" type="button" aria-label="Foto berikutnya">›</button>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
