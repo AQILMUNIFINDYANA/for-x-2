@@ -8,7 +8,6 @@
   const openHintEl = document.getElementById("openHint");
   const typedEl = document.getElementById("typed");
   const replayBtn = document.getElementById("replayBtn");
-  const closeLetterBtns = document.querySelectorAll(".js-close-letter");
   const letterSubtitleEl = document.getElementById("letterSubtitle");
 
   const galleryEl = document.getElementById("gallery");
@@ -147,7 +146,6 @@
       toggleLetter();
     }
   });
-  closeLetterBtns.forEach((btn) => btn.addEventListener("click", closeLetter));
   replayBtn.addEventListener("click", typeMessage);
 
   // Gallery rendering & lightbox

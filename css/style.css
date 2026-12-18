@@ -104,7 +104,7 @@ h1 {
 }
 
 .envelope {
-  margin: 30px auto 18px;
+  margin: 52px auto 18px;
   width: 150px;
   height: 104px;
   position: relative;
@@ -202,17 +202,6 @@ h1 {
 .btn:hover {
   transform: translateY(-2px);
   background: #91374f;
-}
-
-.btn-outline {
-  background: #fff9fa;
-  color: #a65369;
-  border: 1px solid #e8c5cd;
-  box-shadow: 0 6px 16px #a9435c14;
-}
-
-.btn-outline:hover {
-  background: #fff0f3;
 }
 
 .upload {
