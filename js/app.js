@@ -69,7 +69,7 @@
         clearInterval(typingTimer);
         typedEl.classList.remove("cursor");
       }
-    }, 22);
+    }, 12);
   }
 
   async function tryAutoPlayAudio() {

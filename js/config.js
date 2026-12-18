@@ -4,18 +4,26 @@
  */
 window.SITE_CONFIG = {
   letterSubtitle: "Sheila on 7 · soundtrack untuk kenangan kita",
-  letterMessage: `Untuk barudak X-2,
+  letterMessage: `Untuk anak-anak hebat kelas X-2 yang pernah menjadi bagian dari perjalanan singkat Ibu di SMAN 28 Bandung.
 
-Mungkin suatu hari nanti, kita akan sibuk dengan jalan dan cerita masing-masing. Ruang kelas yang dulu terasa biasa, suara ramai saat pelajaran, candaan receh, tugas yang dikerjakan bersama, sampai momen-momen kecil yang dulu tidak terpikir akan dirindukan—semuanya perlahan akan menjadi kenangan.
+Terima kasih sudah hadir dan menjadi bagian dari cerita kecil dalam perjalanan Ibu sebagai seorang calon pendidik. Mungkin waktu kebersamaan kita tidak begitu lama, hanya beberapa pertemuan di dalam kelas, beberapa pelajaran yang kita lalui bersama, serta canda dan tawa yang mungkin terlihat sederhana. Namun, percayalah, setiap momen itu akan menjadi kenangan yang berharga bagi Ibu.
 
-Terima kasih sudah menjadi bagian dari hari-hari yang berwarna. Kita pernah tertawa bersama, belajar bersama, saling membantu, dan melewati banyak hal sebagai satu kelas. Tidak semua hari selalu sempurna, tapi justru itu yang membuat cerita kita terasa nyata.
+Terima kasih karena sudah mau menerima kehadiran Ibu, mendengarkan setiap penjelasan, mengikuti pembelajaran, dan memberikan pengalaman yang begitu berarti. Maaf apabila selama mengajar masih banyak kekurangan, apabila ada perkataan yang kurang berkenan, penjelasan yang sulit dipahami, atau sikap yang tanpa sengaja membuat kalian merasa tidak nyaman. Ketahuilah, Ibu juga masih belajar, masih berproses, dan kalian telah menjadi bagian dari proses tersebut.
 
-Kalau nanti kita bertemu lagi, semoga masih ada sapaan hangat dan tawa yang sama. Jarak dan waktu boleh membawa kita ke tempat berbeda, tapi kenangan tentang X-2 akan selalu punya tempat tersendiri.
+Anak-anak, perjalanan kalian masih sangat panjang. Jangan pernah takut untuk bermimpi besar hanya karena merasa belum cukup hebat. Jangan menyerah hanya karena sesekali gagal. Nilai di atas kertas memang penting, tetapi kejujuran, kebaikan hati, tanggung jawab, dan kemauan untuk terus belajar jauh lebih berharga dalam membentuk diri kalian menjadi manusia yang sesungguhnya.
 
-Jaga diri baik-baik, kejar semua mimpi kalian, dan jangan lupa bahagia.
+Ibu berdoa semoga kalian selalu diberikan kesehatan, kemudahan dalam menuntut ilmu, kelancaran dalam meraih cita-cita, serta dikelilingi oleh orang-orang baik. Semoga setiap langkah kalian selalu diberkahi, setiap usaha membuahkan hasil terbaik, dan setiap doa yang kalian panjatkan menemukan jalan untuk dikabulkan oleh Tuhan.
 
-Dengan penuh sayang,
-Seseorang dari X-2 ❤️`,
+Mungkin setelah ini kita tidak lagi bertemu setiap hari di ruang kelas yang sama. Namun, Ibu berharap ilmu dan sedikit pengalaman yang pernah dibagikan dapat menjadi bekal untuk perjalanan kalian selanjutnya.
+
+Terakhir, terima kasih telah memberikan warna dalam perjalanan GEMA Ibu. Kalian mungkin hanya mengenal Ibu sebagai guru magang yang pernah mengajar di kelas, tetapi bagi Ibu, kalian adalah bagian dari pengalaman yang tidak akan mudah dilupakan.
+
+Tetaplah tumbuh, tetaplah bermimpi, dan jadilah seseorang yang kelak bisa kalian banggakan.
+
+Sampai bertemu di kesempatan terbaik dalam kehidupan masing-masing. Semoga masa depan mempertemukan kalian dengan begitu banyak kebahagiaan dan keberhasilan.
+
+Dengan penuh rasa syukur dan kasih sayang,
+Guru Mulok kalian. 🤍`,
 
   // Daftar foto yang tampil otomatis untuk semua pengunjung.
   photos: [
