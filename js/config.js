@@ -31,7 +31,11 @@ Guru Mulok kalian. 🤍`,
     { src: "assets/photos/foto-2.jpg", caption: "Karya kipas warna-warni X-2", rot: "1.8deg" },
     { src: "assets/photos/foto-3.jpg", caption: "Momen hangat di kelas", rot: "-1.5deg" },
     { src: "assets/photos/foto-4.jpg", caption: "Seragam Pramuka di ruang kelas", rot: "2.2deg" },
-    { src: "assets/photos/foto-5.jpg", caption: "Batik Day · barudak X-2 SMAN 28", rot: "-1.8deg" }
+    { src: "assets/photos/foto-5.jpg", caption: "Batik Day · barudak X-2 SMAN 28", rot: "-1.8deg" },
+    { src: "assets/photos/foto-6.jpg", caption: "Kumpul santai di GOR", rot: "1.5deg" },
+    { src: "assets/photos/foto-7.jpg", caption: "Dihukum gara-gara jajan di jam pelajaran 😂", rot: "-2.1deg" },
+    { src: "assets/photos/foto-8.jpg", caption: "Pose seru habis olahraga", rot: "2deg" },
+    { src: "assets/photos/foto-9.jpg", caption: "Dihukum juga gara-gara jajan di jam pelajaran 😅", rot: "-1.4deg" }
   ],
 
   // File musik utama yang ikut terpublish di GitHub.
