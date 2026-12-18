@@ -204,6 +204,17 @@ h1 {
   background: #91374f;
 }
 
+.btn-outline {
+  background: #fff9fa;
+  color: #a65369;
+  border: 1px solid #e8c5cd;
+  box-shadow: 0 6px 16px #a9435c14;
+}
+
+.btn-outline:hover {
+  background: #fff0f3;
+}
+
 .upload {
   display: inline-flex;
   align-items: center;

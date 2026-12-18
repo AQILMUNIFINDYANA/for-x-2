@@ -1,11 +1,14 @@
 (() => {
   const config = window.SITE_CONFIG || {};
 
+  const homeEl = document.getElementById("home");
   const mainEl = document.getElementById("main");
   const envEl = document.getElementById("envelope");
   const openBtn = document.getElementById("openBtn");
+  const openHintEl = document.getElementById("openHint");
   const typedEl = document.getElementById("typed");
   const replayBtn = document.getElementById("replayBtn");
+  const closeLetterBtns = document.querySelectorAll(".js-close-letter");
   const letterSubtitleEl = document.getElementById("letterSubtitle");
 
   const galleryEl = document.getElementById("gallery");
@@ -32,6 +35,7 @@
   const miniMusicLabel = document.getElementById("miniMusicLabel");
 
   let typingTimer = null;
+  let openTimer = null;
   let letterOpened = false;
   let modalItems = [];
   let modalIndex = -1;
@@ -83,16 +87,17 @@
   }
 
   function openLetter() {
+    if (letterOpened) return;
+    letterOpened = true;
+    clearTimeout(openTimer);
+
     envEl.classList.add("open");
+    envEl.setAttribute("aria-label", "Tutup surat");
+    openBtn.textContent = "Tutup surat ✉";
+    if (openHintEl) openHintEl.textContent = "sentuh amplopnya untuk menutup surat";
     tryAutoPlayAudio();
 
-    if (letterOpened) {
-      mainEl.scrollIntoView({ behavior: "smooth" });
-      return;
-    }
-
-    letterOpened = true;
-    setTimeout(() => {
+    openTimer = setTimeout(() => {
       mainEl.classList.remove("hidden");
       if (audioEl.src) {
         miniMusicBtn.classList.remove("hidden");
@@ -102,14 +107,47 @@
     }, 450);
   }
 
-  openBtn.addEventListener("click", openLetter);
-  envEl.addEventListener("click", openLetter);
+  function closeLetter() {
+    if (!letterOpened) return;
+    letterOpened = false;
+    clearTimeout(openTimer);
+    clearInterval(typingTimer);
+
+    envEl.classList.remove("open");
+    envEl.setAttribute("aria-label", "Buka surat");
+    openBtn.textContent = "Buka surat ✉";
+    if (openHintEl) openHintEl.textContent = "sentuh amplopnya untuk membuka surat";
+
+    mainEl.classList.add("hidden");
+    miniMusicBtn.classList.add("hidden");
+
+    if (!audioEl.paused) {
+      audioEl.pause();
+    }
+    audioEl.currentTime = 0;
+
+    if (homeEl) {
+      homeEl.scrollIntoView({ behavior: "smooth" });
+    }
+  }
+
+  function toggleLetter() {
+    if (letterOpened) {
+      closeLetter();
+    } else {
+      openLetter();
+    }
+  }
+
+  openBtn.addEventListener("click", toggleLetter);
+  envEl.addEventListener("click", toggleLetter);
   envEl.addEventListener("keydown", (event) => {
     if (event.key === "Enter" || event.key === " ") {
       event.preventDefault();
-      openLetter();
+      toggleLetter();
     }
   });
+  closeLetterBtns.forEach((btn) => btn.addEventListener("click", closeLetter));
   replayBtn.addEventListener("click", typeMessage);
 
   // Gallery rendering & lightbox
