@@ -35,10 +35,9 @@ Guru Mulok kalian. 🤍`,
   ],
 
   // File musik utama yang ikut terpublish di GitHub.
-  // Contoh: { src: "assets/audio/sebuah-kisah-klasik.mp3", title: "Sebuah Kisah Klasik", artist: "Sheila on 7" }
   audio: {
-    src: "",
+    src: "assets/audio/sebuah-kisah-klasik.mp3",
     title: "Sebuah Kisah Klasik",
-    artist: "Sheila on 7 · belum ada file lagu terpasang"
+    artist: "Sheila on 7"
   }
 };

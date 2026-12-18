@@ -22,7 +22,6 @@
   const discEl = document.getElementById("disc");
   const songNameEl = document.getElementById("songName");
   const songInfoEl = document.getElementById("songInfo");
-  const audioUploadInput = document.getElementById("audioUpload");
   const seekBar = document.getElementById("seekBar");
   const progressWrap = document.getElementById("progressWrap");
   const currentTimeEl = document.getElementById("currentTime");
@@ -275,14 +274,6 @@
   playBtn.addEventListener("click", togglePlay);
   miniMusicBtn.addEventListener("click", togglePlay);
 
-  audioUploadInput.addEventListener("change", (event) => {
-    const file = event.target.files[0];
-    if (!file) return;
-    const url = URL.createObjectURL(file);
-    const cleanTitle = file.name.replace(/\.[^.]+$/, "");
-    setAudioSource(url, cleanTitle, "File musik dari perangkat (sementara)");
-  });
-
   audioEl.addEventListener("loadedmetadata", () => {
     totalTimeEl.textContent = formatTime(audioEl.duration);
   });
@@ -299,5 +290,7 @@
     audioEl.currentTime = (Number(seekBar.value) / 100) * audioEl.duration;
   });
 
+  audioEl.addEventListener("play", () => updatePlayUI(true));
+  audioEl.addEventListener("pause", () => updatePlayUI(false));
   audioEl.addEventListener("ended", () => updatePlayUI(false));
 })();
